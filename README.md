@@ -14,29 +14,29 @@ rename to index.html
 
 <!-- CSV_START -->
 ```csv
-Date: 25/11/2026
+Date: 27/11/2026
 Guest: JB Gill
-Max: 125
+Max: 146
 
 ROUND,S,E,L,E,C,T,I,O,N,TARGET,ANSWERS
-L01,L,E,G,O,N,I,C,J,A,,"CAJOLING, LEGION"
-L02,U,E,A,M,S,W,U,N,G,,"MEANS, amuse ☓6, SWAGMEN"
-N01,100,10,2,10,1,6,,,,404,
-T01,"The darts won't travel, unless they're this.",
-T01,H,E,L,D,G,I,F,T,,,FLIGHTED
-L03,L,F,R,I,O,T,U,D,I,,"FRUIT, DRIFT, FLORUIT"
-L04,L,A,B,T,E,S,D,O,G,,"GOBLETS, BLOATED, BLASTED, GLOATED"
-N02,100,1,10,8,9,9,,,,225,
-L05,D,I,E,T,U,R,S,O,Z,,"OUTSIDER, OUTRIDES"
-L06,R,N,E,I,L,C,O,T,I,,"CORNET, RECOIL"
-N03,25,9,8,3,10,4,,,,567,
-T02,These will help you give a plucky performance.,
-T02,E,P,I,C,T,E,N,T,,,PINCETTE
-L07,S,D,P,E,U,E,N,I,S,,SUSPEND
-L08,T,A,S,F,I,H,E,R,O,,"HOARIEST, SHAFTER"
-L09,S,R,A,E,P,N,O,R,S,,"SPORRANS, PERSONAS"
-L10,K,E,T,O,V,P,A,E,M,,"METOPE, OVATE"
-N04,25,100,10,6,5,3,,,,711,
-C01,T,A,N,G,Y,B,R,I,E,,BETRAYING
+L01,P,E,N,W,O,D,L,I,C,,"PENCIL, DOCILE, CLOWNED, POLICED"
+L02,N,T,M,U,E,O,S,G,E,,"TONGUES, TONGUES, GEMSTONE"
+N01,25,6,9,9,5,8,,,,311,
+T01,"You can get these on a car, but you'll want to avoid reading them.",
+T01,O,I,L,P,R,E,S,S,,,SPOILERS
+L03,T,I,E,A,S,K,E,T,D,,"SKATED, TEASED, DISKETTE"
+L04,L,O,P,A,S,E,T,M,I,,"SPOLIATE, PASTIME, LOAMIEST"
+N02,25,2,8,8,1,9,,,,267,
+L05,D,A,R,E,F,G,A,Z,D,,"GRAZED, GRADED"
+L06,C,R,S,E,U,E,N,T,I,,"INSECURE, RESCUE, CENTURIES"
+N03,75,8,4,9,3,7,,,,894,
+T02,"Put this part of a coal mine, with a volcanic spillage, and you're in Slovakia .",
+T02,T,R,A,C,E,B,I,T,,,BRATTICE
+L07,Y,R,S,E,I,R,P,U,T,,"STIRRUP, STIRRUP, RUSTIER"
+L08,D,A,T,I,N,E,S,A,G,,"SEDATING, SEDATING, STEADING"
+L09,C,N,G,O,E,O,R,P,I,,"COOPERING, COOPERING"
+L10,T,A,R,U,V,I,B,O,E,,"VIBRATE, VIBRATE, ABORTIVE, OUTBRAVE"
+N04,8,3,9,4,5,10,,,,540,
+C01,A,R,R,A,N,G,E,F,C,,FRAGRANCE
 ```
 <!-- CSV_END -->
