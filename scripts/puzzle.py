@@ -9,7 +9,7 @@ import requests
 from bs4 import BeautifulSoup
 
 BASE_URL = "https://wiki.apterous.org"
-SERIES_URL = f"{BASE_URL}/Series_94"
+SERIES_URL = f"{BASE_URL}/Championship_of_Champions_XVII"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; PuzzleBot/1.0)"}
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
